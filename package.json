@@ -1,0 +1,19 @@
+{
+  "name": "pii-redactor",
+  "version": "1.0.0",
+  "description": "PII redaction tool for .docx documents (style-preserving)",
+  "type": "module",
+  "main": "redact-styled.js",
+  "scripts": {
+    "start": "node redact-styled.js",
+    "test:emails": "node evaluate-emails.js",
+    "test:names": "node evaluate-names.js",
+    "test:structured": "node test-structured.js"
+  },
+  "dependencies": {
+    "compromise": "^14.0.0",
+    "docx": "^9.0.0",
+    "mammoth": "^1.8.0",
+    "pizzip": "^3.1.0"
+  }
+}
